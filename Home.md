@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/assets/Playlist%20Studio%205.0.png" alt="Playlist Studio 5.0" width="100%">
+  <img src="https://github.com/saeidrahmanbd/BDIX-IPTV/blob/main/assets/playlist-studio-5.png" alt="Playlist Studio 5.0" width="100%">
 </p>
 
 ---
